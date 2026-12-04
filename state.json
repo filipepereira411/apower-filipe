@@ -1,6 +1,124 @@
 {
-  "devices": [],
+  "devices": [
+    {
+      "id": "monitor-4f5hx2",
+      "type": "monitor",
+      "name": "Olá escola",
+      "model": "HP",
+      "ip": "192.168.0.10",
+      "latency": 21,
+      "battery": null,
+      "online": true,
+      "values": {
+        "brightness": 60,
+        "contrast": 50,
+        "res": "1920×1080",
+        "hdr": false,
+        "eye": false
+      }
+    },
+    {
+      "id": "prn1",
+      "type": "printer",
+      "name": "Impressora Laser",
+      "model": "Apower Print L2",
+      "ip": "192.168.1.52",
+      "latency": 41,
+      "battery": null,
+      "online": false,
+      "values": {
+        "quality": "Normal",
+        "paper": "A4",
+        "eco": true,
+        "duplex": false
+      }
+    }
+  ],
   "log": [
+    {
+      "t": "2026-11-08T16:59:32.075Z",
+      "msg": "Hardware real detetado: nenhum (modo simulado)"
+    },
+    {
+      "t": "2026-11-08T16:58:27.912Z",
+      "msg": "Dispositivo ligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:27.432Z",
+      "msg": "Dispositivo desligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:27.201Z",
+      "msg": "Dispositivo ligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:26.928Z",
+      "msg": "Dispositivo desligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:26.752Z",
+      "msg": "Dispositivo ligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:26.553Z",
+      "msg": "Dispositivo desligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:26.225Z",
+      "msg": "Dispositivo ligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:25.936Z",
+      "msg": "Dispositivo desligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:25.745Z",
+      "msg": "Dispositivo ligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:25.552Z",
+      "msg": "Dispositivo desligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:25.312Z",
+      "msg": "Dispositivo ligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:25.104Z",
+      "msg": "Dispositivo desligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:24.944Z",
+      "msg": "Dispositivo ligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:24.792Z",
+      "msg": "Dispositivo desligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:24.600Z",
+      "msg": "Dispositivo ligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:24.433Z",
+      "msg": "Dispositivo desligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:24.129Z",
+      "msg": "Dispositivo ligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:58:23.193Z",
+      "msg": "Dispositivo desligado: Olá escola"
+    },
+    {
+      "t": "2026-11-08T16:49:23.511Z",
+      "msg": "Sincronização global concluída (1 dispositivos)"
+    },
+    {
+      "t": "2026-11-08T16:49:20.283Z",
+      "msg": "Dispositivo adicionado: Olá escola"
+    },
     {
       "t": "2026-11-08T16:46:24.732Z",
       "msg": "Hardware real detetado: nenhum (modo simulado)"
@@ -38,9 +156,5 @@
       "msg": "ApowerFilipe iniciado — 6 dispositivos encontrados"
     }
   ],
-  "ignored": [
-    "spk1",
-    "mon1",
-    "prn1"
-  ]
+  "ignored": []
 }
